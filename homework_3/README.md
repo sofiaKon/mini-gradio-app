@@ -1,0 +1,4 @@
+# Homework 3 — Titanic Dataset
+
+- [Data Transformation](2555045_Kondovina_Titanic_Datatransformation.ipynb)
+- [Threefold Split & Hyperparameter Tuning](2555045_Kondovina_Titanic_Threefold_split.ipynb)
